@@ -13,11 +13,11 @@
 
         <nav class="navbar">
             <ul>
-                <li><a href="#">Inicio</a></li>
-                <li><a href="#">Nosotros</a></li>
-                <li><a href="#">Espacios</a></li>
-                <li><a href="#">Preguntas</a></li>
-                <li><a href="#">Opiniones</a></li>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#seccion-nosotros">Nosotros</a></li>
+                <li><a href="#seccion-planes">Espacios</a></li>
+                <li><a href="#seccion-preguntas">Preguntas</a></li>
+                <li><a href="#seccion-opiniones">Opiniones</a></li>
                 <li><a href="#">Precios</a></li>
             </ul>
         </nav>
@@ -26,14 +26,220 @@
 
     <main class="contenido-principal">
 
-        <section class="seccion-enunciado">
+        <section class="seccion-inicio" id="inicio">
 
-            <h1 class="titulo">Espacios que impulsan tu forma de trabajar</h1>
+            <h1 class="titulo-principal"><span class="texto-amarillo"> Espacios que impulsan </span>
+                <br><span class="texto-blanco">tu forma de trabajar</span> 
+            </h1>
 
-                <p>Escritorios, oficinas y salas listas para que tu equipo se concentre, se reúna y crezca
-                sin preocuparse por nada más.</p>
-                
+            <p class="descripcion-principal">Escritorios, oficinas y salas listas para que tu equipo se concentre, se reúna y crezca
+            sin preocuparse por nada más.</p>
+
+        
+
+            <div id="contenedor-formulario">
+
+                <form class="reserva-visita">
+
+                    <input 
+                        class="espacio-correo"
+                        type="email"
+                        name="correo"
+                        placeholder="tucorreo@ejemplo.com"
+                        required>
+
+
+                    <button class="boton-enviar" type="submit">Reservar visita</button>
+
+                </form>
+
+            </div>
+
         </section>
+
+        <section id="seccion-nosotros">
+
+            <div class="contenido-nosotros">
+
+                <span class="etiqueta-nosotros">NOSOTROS</span>
+                
+                <h2 class="titulo-nosotros">Un lugar pensado para concentrarte y conectar</h2>
+
+                <p class="descripcion-nosotros">Tenemos tres sedes en El Poblado, Laureles y Envigado con internet de fibra,
+                café de origen y comunidad. Llegas con tu portátil y nosotros nos encargamos del resto.</p>
+
+                <a href="#seccion-planes" class="boton-espacios">Ver espacios -> </a>
+            </div>
+
+            <div class="imagen-nosotros">
+
+                <img src="img/nosotros.png" alt="personas en coworking" class="imagen-coworking">
+
+            </div>
+        </section>
+
+        <section id="seccion-planes">
+
+            <div class="contenido-planes">
+
+                <span class="etiqueta-planes">ESPACIOS</span>
+
+                <h2 class="titulo-planes">Planes para cada etapa de tu equipo</h2>
+
+                <p class="descripcion-planes">
+                    Freelancers, startups y equipos remotos ya trabajan con nosotros todos los días.
+                </p>
+
+            </div>
+
+            <div class="contenedor-tarjetas">
+
+                <article class="tarjeta-plan">
+                    <span class="icono-plan"></span>
+
+                    <div class="informacion-plan">
+                        <h3 class="nombre-plan">Escritorio flexible</h3>
+
+                        <p class="descripcion-plan"> Elige cualquier puesto libre
+                            y trabaja el dia que quieras.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="tarjeta-plan">
+                    <span class="icono-plan"></span>
+
+                    <div class="informacion-plan">
+                        <h3 class="nombre-plan">Oficina privada</h3>
+
+                        <p class="descripcion-plan">Un espacio cerrado para tu equipo, 
+                            con llave y mobiliario incluido.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="tarjeta-plan">
+                    <span class="icono-plan"></span>
+
+                    <div class="informacion-plan">
+                        <h3 class="nombre-plan">Salas de reunion</h3>
+
+                        <p class="descripcion-plan">Resérvalas por horas,
+                             con pantalla y videollamada listas.
+                        </p>
+                    </div>
+                </article>
+                
+            </div>
+            
+        </section>
+
+
+        <section id="seccion-preguntas">
+
+            <div class="contenedor-preguntas">
+
+                <h2 class="titulo-preguntas">Preguntas frecuentes</h2>
+
+                <details class="pregunta">
+                    <summary>¿Puedo visitar antes de pagar?</summary>
+                    <p>Sí. Reserva una visita gratis y trabaja un día completo
+                    con nosotros.</p>
+                </details>
+
+                <details class="pregunta">
+                    <summary>¿Qué incluye la membresía?</summary>
+                    <p>Internet, café, impresión básica, lockers y acceso a
+                    eventos de la comunidad.</p>
+                </details>
+
+                <details class="pregunta">
+                    <summary>¿Puedo cambiar de plan?</summary>
+                    <p>Claro. Puedes subir o bajar de plan cada mes sin penalidad.</p>
+                </details>
+
+            </div>
+
+            <div class="contenedor-suscripcion">
+                <h2 class="titulo-suscripcion">¿Quieres conocer Altura?</h2>
+
+                <p class="descripcion-suscripcion">Suscríbete a nuestro boletín y recibe eventos,
+                promociones y novedades de la comunidad.</p>
+
+                <form class="formulario-suscripcion">
+
+                    <input 
+                        class="espacio-correo"
+                        type="email"
+                        name="correo"
+                        placeholder="tucorreo@ejemplo.com"
+                        required>
+
+                    <button class="boton-enviar" type="submit">Suscribirme</button>
+                </form>
+            </div>
+        </section>
+
+
+        <section id="seccion-opiniones">
+
+            <span class="etiqueta-opiniones">OPINIONES</span>
+
+            <h2 class="titulo-opiniones">Lo que dice nuestra comunidad</h2>
+
+            <div class="contenedor-opiniones">
+
+                <article class="tarjeta-opinion">
+
+                    <div class="perfil-opinion">
+                        <span class="iniciales">LM</span>
+
+                        <div class="datos-persona">
+                            <h3 class="nombre-persona">Laura Mejia</h3>
+                            <p class="profesion-persona">Diseñadora freelance</p>
+                        </div>
+                    </div>
+
+                    <p class="texto-opinion">"Desde que trabajo en Altura soy el doble de
+                    productiva. Y el café es buenísimo."</p>
+
+                </article>
+
+                <article class="tarjeta-opinion">
+
+                    <div class="perfil-opinion">
+                        <span class="iniciales">AC</span>
+
+                        <div class="datos-persona">
+                            <h3 class="nombre-persona">Andres Cardona</h3>
+                            <p class="profesion-persona">CEO de una startup</p>
+                        </div>
+                    </div>
+
+                    <p class="texto-opinion">"Pasamos de tres a doce personas sin cambiar de
+                    oficina. Crecieron con nosotros."</p>
+                    
+                </article>
+
+                <article class="tarjeta-opinion">
+
+                    <div class="perfil-opinion">
+                        <span class="iniciales">SR</span>
+
+                        <div class="datos-persona">
+                            <h3 class="nombre-persona">Sofia Rendon</h3>
+                            <p class="profesion-persona">Desarrolladora remota</p>
+                        </div>
+                    </div>
+
+                    <p class="texto-opinion">"Encontré una comunidad increíble. Ya no
+                    trabajo sola desde la casa."</p>
+                    
+                </article>
+            </div>
+        </section>
+
+
     </main>
 
     
